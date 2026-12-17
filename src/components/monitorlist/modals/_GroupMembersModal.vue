@@ -87,7 +87,7 @@ export default {
             default: false
         },
         groupId: {
-            type: String,
+            type: [String, Number],
             default: ''
         },
         targetlist: {

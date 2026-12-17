@@ -1213,7 +1213,11 @@ export default {
                 method: "get",
                 url: "https://api2.cognizata.com/api/v2/monitor/monitorGroupName",
                 params: {
-                    search: this.$route.query.name,
+                    type: "grouplist",
+                    page: 1,
+                    limit: 10,
+                    search: "",
+                    group_id: this.$route.query.id,
                 },
                 headers: {
                     Authorization: "Bearer " + localStorage.getItem("token"),
